@@ -46,7 +46,7 @@
 
 | Saisie des Transactions (`Transaction`) | Planification Budgétaire (`Budget`) |
 | :---: | :---: |
-| ![Formulaire Transactions](Gestion_Depenses/Transaction_Gestion_Depenses_f1-vuD.png) | ![Budget Annuel](https://github.com/Ramuo224/Applications-Excel-RH-Finance/blob/main/Gestion_Depenses/Budget_Gestion_Depenses.png) |
+| ![Formulaire Transactions](https://github.com/Ramuo224/Applications-Excel-RH-Finance/blob/main/Gestion_Depenses/Transaction_Gestion_Depenses.png) | ![Budget Annuel](https://github.com/Ramuo224/Applications-Excel-RH-Finance/blob/main/Gestion_Depenses/Budget_Gestion_Depenses.png) |
 
 * **Interface de saisie interactive :** Formulaire dédié avec boutons d'action (**Ajouter** / **Annuler**) alimentant automatiquement l'historique des transactions.
 * **Matrice budgétaire sur 12 mois :** Suivi détaillé de janvier à décembre pour l'ensemble des revenus, dépenses courantes, factures et crédits.
