@@ -11,7 +11,7 @@
 **Objectif :** Centraliser la base du personnel, piloter les indicateurs RH en temps réel et automatiser l'édition de documents administratifs.
 
 ### 📊 Tableau de bord RH (`Dashboard`)
-![Tableau de bord Gestion RH](Gestion_RH/Dashboard_Gestion_RH_nBqyBQ.png)
+![Tableau de bord Gestion RH](https://github.com/Ramuo224/Applications-Excel-RH-Finance/blob/main/Gestion_RH/Dashboard_Gestion_RH.png)
 
 * **Indicateurs clés (KPIs) :** Effectif global (**110** employés), masse salariale brute (**380 600,00 €**), salaire brut moyen (**3 460,00 €**), âge moyen (**36,6 ans**), ancienneté moyenne (**5,80 ans**) et taux de turnover (**11,71 %**).
 * **Analyses visuelles & Alertes :**
@@ -23,7 +23,7 @@
 
 | Base du Personnel (`Personnels`) | Génération d'Attestation (`Attestation`) | Tables de Paramètres (`Paramètres`) |
 | :---: | :---: | :---: |
-| ![Base Personnel](Gestion_RH/Personnel_Gestion_RH_4I4ztE.png) | ![Certificat de travail](Gestion_RH/Attestation_Gestion_RH_4ZXg6I.png) | ![Paramètres RH](Gestion_RH/Parametre_Gestion_RH_AbOkgu.png) |
+| ![Base Personnel]() | ![Certificat de travail](Gestion_RH/Attestation_Gestion_RH_4ZXg6I.png) | ![Paramètres RH](Gestion_RH/Parametre_Gestion_RH_AbOkgu.png) |
 
 * **Base de données structurée :** Suivi complet des matricules, statuts d'activité, dates d'embauche/sortie, tranches d'âge et de salaire calculées dynamiquement.
 * **Générateur de Certificat de Travail :** Sélection d'un employé par son matricule (`EMP-084`) pour remplir automatiquement l'attestation officielle prête à imprimer.
