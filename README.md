@@ -23,7 +23,7 @@
 
 | Base du Personnel (`Personnels`) | Génération d'Attestation (`Attestation`) | Tables de Paramètres (`Paramètres`) |
 | :---: | :---: | :---: |
-| ![Base Personnel]() | ![Certificat de travail](Gestion_RH/Attestation_Gestion_RH_4ZXg6I.png) | ![Paramètres RH](Gestion_RH/Parametre_Gestion_RH_AbOkgu.png) |
+| ![Base Personnel](https://github.com/Ramuo224/Applications-Excel-RH-Finance/blob/main/Gestion_RH/Personnel_Gestion_RH.png) | ![Certificat de travail](Gestion_RH/Attestation_Gestion_RH_4ZXg6I.png) | ![Paramètres RH](Gestion_RH/Parametre_Gestion_RH_AbOkgu.png) |
 
 * **Base de données structurée :** Suivi complet des matricules, statuts d'activité, dates d'embauche/sortie, tranches d'âge et de salaire calculées dynamiquement.
 * **Générateur de Certificat de Travail :** Sélection d'un employé par son matricule (`EMP-084`) pour remplir automatiquement l'attestation officielle prête à imprimer.
