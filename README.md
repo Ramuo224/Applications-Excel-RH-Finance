@@ -35,7 +35,7 @@
 **Objectif :** Piloter un budget annuel, enregistrer les transactions quotidiennes via un formulaire dédié et comparer en direct le réalisé au prévisionnel.
 
 ### 📊 Tableau de bord Financier (`Dashboard`)
-![Tableau de bord Gestion des Dépenses](Gestion_Depenses/Dashboard_Gestion_Depenses_LDCwX_.png)
+![Tableau de bord Gestion des Dépenses](https://github.com/Ramuo224/Applications-Excel-RH-Finance/blob/main/Gestion_Depenses/Dashboard_Gestion_Depenses.png)
 
 * **Indicateurs clés (KPIs) :** Suivi mensuel ou global du revenu total, des dépenses variables, des charges fixes, de l'épargne et du solde net.
 * **Analyses visuelles :**
